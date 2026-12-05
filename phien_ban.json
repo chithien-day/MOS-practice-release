@@ -1,0 +1,17 @@
+{
+  "de": {
+    "file": "DeThi.mosdata",
+    "sha256": "c3797e3efdf03f83180c433aa5b7151da1211821863e2f0de404a4bc7d0f425e",
+    "size": 60788717,
+    "id": "26ad6e2feb4141e8",
+    "min_app": "2026.12.05.1"
+  },
+  "app": {
+    "file": "MOSPractice_Setup.exe",
+    "sha256": "0df7c30bc837020c825cf7208b0fec3d3fd35b723b1a1f30c0479ee25e79cca5",
+    "size": 92368700,
+    "version": "2026.12.05.1"
+  },
+  "ghi_chu": "",
+  "ngay": "2026-12-05 23:05"
+}
